@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Valkyrie for Mac: AI agents for your docs, mail and slides</title>
-<meta name="description" content="Valkyrie is a free Mac app that puts Gmail, Google Docs, Drive, Word and PowerPoint in one window, with AI agents and Tab autocomplete.">
+<title>Valkyrie for Mac and Windows: AI agents for your docs, mail and slides</title>
+<meta name="description" content="Valkyrie is a free app for Mac and Windows that puts Gmail, Google Docs, Drive, Word and PowerPoint in one window, with AI agents and Tab autocomplete.">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <style>
   :root { --bg:#141414; --panel:#1c1c1c; --fg:#f5f5f5; --fg2:#b9b9b9; --fg3:#8c8c8c; --line:#2a2a2a; --red:#e5383b; }
@@ -26,6 +26,9 @@
   .lead { color:var(--fg2); font-size:19px; max-width:600px; margin:0 auto 32px; }
   .meta { color:var(--fg3); font-size:14px; margin-top:14px; }
   #other { display:none; color:#f9b25a; }
+  .downloads { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+  .btn.alt { background:transparent; color:var(--fg) !important; border:1px solid #444; }
+  .beta { font-size:11px; font-weight:600; background:#f9b25a; color:#111; border-radius:5px; padding:1px 6px; }
   .shot { display:block; width:100%; height:auto; border:1px solid var(--line); border-radius:12px; box-shadow:0 30px 80px rgba(0,0,0,.5); }
   section { padding:88px 0 0; }
   h2 { font-size:30px; letter-spacing:-.02em; margin:0 0 28px; font-weight:620; }
@@ -52,20 +55,21 @@
       <a class="hide" href="#features">Features</a>
       <a class="hide" href="#install">Install</a>
       <a class="hide" href="#faq">FAQ</a>
-      <a class="btn small" href="https://github.com/AndrewPrakash1/valkyrie/releases/latest/download/Valkyrie.dmg">Download</a>
+      <a class="btn small" id="nav-download" href="https://github.com/AndrewPrakash1/valkyrie/releases/latest/download/Valkyrie.dmg">Download</a>
     </div>
   </nav>
 
   <header id="top">
     <img src="logo.svg" alt="Valkyrie logo">
     <h1>AI agents for your docs, mail and slides</h1>
-    <p class="lead">Gmail, Google Docs, Drive, Word and PowerPoint in one Mac app, with agents that work beside you and autocomplete everywhere you type.</p>
-    <a class="btn" href="https://github.com/AndrewPrakash1/valkyrie/releases/latest/download/Valkyrie.dmg">
-      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v9M4 7.5 8 11.5l4-4M3 14h10"/></svg>
-      Download for Mac
-    </a>
-    <div class="meta">Free · macOS 14 or later · Uses your own AI key</div>
-    <div class="meta" id="other">Valkyrie runs on macOS only. Open this page on a Mac to install it.</div>
+    <p class="lead">Gmail, Google Docs, Drive, Word and PowerPoint in one app, with agents that work beside you and autocomplete everywhere you type.</p>
+    <div class="downloads">
+      <a class="btn" id="mac" href="https://github.com/AndrewPrakash1/valkyrie/releases/latest/download/Valkyrie.dmg"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v9M4 7.5 8 11.5l4-4M3 14h10"/></svg> Download for Mac</a>
+      <a class="btn alt" id="windows" href="https://github.com/AndrewPrakash1/valkyrie/releases/download/windows-beta/Valkyrie-Setup.exe"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v9M4 7.5 8 11.5l4-4M3 14h10"/></svg> Download for Windows <span class="beta">Beta</span></a>
+    </div>
+    <div class="meta">Free · macOS 14 or later, or 64-bit Windows 10 and 11 · Uses your own AI key</div>
+    <div class="meta">The Windows beta hasn't been tested on a Windows PC yet, so it may not work properly. <a href="https://github.com/AndrewPrakash1/valkyrie/issues">Report a problem</a></div>
+    <div class="meta" id="other">Valkyrie runs on Mac and Windows. Open this page on your computer to install it.</div>
   </header>
 
   <img class="shot" src="screenshot.jpg" width="1600" height="978" alt="Valkyrie showing an agent conversation and a proposed change to a study plan">
@@ -74,8 +78,8 @@
     <h2>One window for the work you already do</h2>
     <div class="grid">
       <div class="card"><h3>Your apps, side by side</h3><p>Open Gmail, Docs, Sheets, Slides, Word, Excel, Outlook, Notion and more in tabs next to your chat.</p></div>
-      <div class="card"><h3>Tab autocomplete</h3><p>Suggestions appear as you write. Press <kbd>Tab</kbd> to accept one or <kbd>⌘→</kbd> for a single word.</p></div>
-      <div class="card"><h3>Edit in place</h3><p>Select text, press <kbd>⌘K</kbd> and say what to change.</p></div>
+      <div class="card"><h3>Tab autocomplete</h3><p>Suggestions appear as you write. Press <kbd>Tab</kbd> to accept one or <kbd>⌘→</kbd> (<kbd>Ctrl+→</kbd> on Windows) for a single word.</p></div>
+      <div class="card"><h3>Edit in place</h3><p>Select text, press <kbd>⌘K</kbd> (<kbd>Ctrl+K</kbd> on Windows) and say what to change.</p></div>
       <div class="card"><h3>Agents in parallel</h3><p>Run up to six agents at once. Each one researches in its own browser and leaves your tabs alone.</p></div>
       <div class="card"><h3>You approve the changes</h3><p>Edits from an agent arrive as a diff. Nothing is saved until you keep it, and you can undo it later.</p></div>
       <div class="card"><h3>Real files</h3><p>Built-in editors for documents, spreadsheets and slides, with export to Word and PowerPoint.</p></div>
@@ -85,27 +89,33 @@
   <section id="install">
     <h2>Get started</h2>
     <ol>
-      <li><b>Install.</b> Open <code>Valkyrie.dmg</code> and drag Valkyrie into Applications.</li>
+      <li><b>Install.</b> On a Mac, open <code>Valkyrie.dmg</code> and drag Valkyrie into Applications. On Windows, run <code>Valkyrie-Setup.exe</code>.</li>
       <li><b>Get a key.</b> Create a free API key at <a href="https://console.groq.com/keys" rel="noopener">Groq</a>, or use <a href="https://openrouter.ai/settings/keys" rel="noopener">OpenRouter</a> for Claude, GPT, Gemini and Grok.</li>
       <li><b>Connect.</b> Paste the key when Valkyrie asks for it. You can change it later in Settings › Models.</li>
     </ol>
-    <div class="note" id="unsigned"><b>First launch.</b> This early release isn't notarized by Apple yet, so macOS blocks it the first time. Try to open Valkyrie once, then go to System Settings › Privacy &amp; Security, scroll down and click <b>Open Anyway</b>.</div>
+    <div class="note" id="unsigned"><b>First launch on a Mac.</b> This early release isn't notarized by Apple yet, so macOS blocks it the first time. Try to open Valkyrie once, then go to System Settings › Privacy &amp; Security, scroll down and click <b>Open Anyway</b>.</div>
+    <div class="note"><b>Installing on Windows.</b> The beta isn't code-signed yet, so Windows may show “Windows protected your PC”. If you downloaded it from this page, click <b>More info</b>, then <b>Run anyway</b>.</div>
   </section>
 
   <section id="faq">
     <h2>Questions</h2>
     <div>
       <details><summary>How much does it cost?</summary><p>Valkyrie is free. Your AI provider sets the price of model usage. Groq and OpenRouter both offer free models with usage limits, and OpenRouter charges for paid models.</p></details>
-      <details><summary>Where does my data go?</summary><p>Valkyrie has no server and collects no analytics. Your files, chats and browser sign-ins stay on your Mac, and your API key stays in the macOS Keychain. Prompts, attached files, pages an agent reads, and the text around your cursor for autocomplete are sent directly to the provider you choose. You can turn autocomplete off or switch it to offline phrases in Settings.</p></details>
-      <details><summary>Can agents act in my accounts?</summary><p>Agents can read pages in the accounts you're signed in to inside Valkyrie. They ask before clicking or typing on a site and before running a command on your Mac.</p></details>
-      <details><summary>Does autocomplete work in desktop Word and Mail?</summary><p>There is an experimental option for it. Turn it on in Settings › Tab and grant Accessibility permission. It covers Word, PowerPoint, Excel, Outlook, Mail, Pages, Keynote, Notes and a few other apps.</p></details>
-      <details><summary>Is there a Windows version?</summary><p>Not yet. Valkyrie currently runs on macOS 14 Sonoma and later.</p></details>
+      <details><summary>Where does my data go?</summary><p>Valkyrie has no server and collects no analytics. Your files, chats and browser sign-ins stay on your computer. Your API key is kept in the macOS Keychain, or encrypted with your Windows account. Prompts, attached files, pages an agent reads, and the text around your cursor for autocomplete are sent directly to the provider you choose. You can turn autocomplete off or switch it to offline phrases in Settings.</p></details>
+      <details><summary>Can agents act in my accounts?</summary><p>Agents can read pages in the accounts you're signed in to inside Valkyrie. They ask before clicking or typing on a site and before running a command on your computer.</p></details>
+      <details><summary>Does autocomplete work in desktop Word and Mail?</summary><p>On a Mac, there is an experimental option for it. Turn it on in Settings › Tab and grant Accessibility permission. It covers Word, PowerPoint, Excel, Outlook, Mail, Pages, Keynote, Notes and a few other apps. On Windows, autocomplete works inside Valkyrie only.</p></details>
+      <details><summary>Is there a Windows version?</summary><p>Yes, as a beta for 64-bit Windows 10 and 11. <a href="https://github.com/AndrewPrakash1/valkyrie/releases/download/windows-beta/Valkyrie-Setup.exe">Download it here</a>. It hasn't been tested on a Windows PC yet, so expect rough edges and please report problems. It can import bookmarks from Chrome or Edge, but you'll need to sign in to your apps again.</p></details>
     </div>
   </section>
 </div>
 <footer><div class="wrap"><span>© 2026 Valkyrie</span><a href="https://github.com/AndrewPrakash1/valkyrie/releases">All releases</a><a href="https://github.com/AndrewPrakash1/valkyrie/issues">Report a problem</a></div></footer>
 <script>
-  if (!/Mac/.test(navigator.platform || navigator.userAgent) || navigator.maxTouchPoints > 1) document.getElementById('other').style.display = 'block';
+  const ua = navigator.userAgent, $ = (id) => document.getElementById(id);
+  if (/Windows NT/.test(ua)) {
+    $('mac').classList.add('alt'); $('windows').classList.remove('alt');
+    $('windows').after($('mac'));
+    $('nav-download').href = $('windows').href;
+  } else if (!/Macintosh/.test(ua) || navigator.maxTouchPoints > 1) $('other').style.display = 'block';
 </script>
 </body>
 </html>
